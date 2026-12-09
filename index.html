@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Shree Royal Palace | Mangrul Pir</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#fff8ee;color:#222}
+header{background:#1a120b;color:white;padding:15px 30px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+header h1{color:#ffb703;font-size:26px}
+header h1 span{color:white;font-size:16px}
+nav a{color:white;text-decoration:none;margin:0 12px;font-weight:600}
+nav a:hover{color:#ffb703}
+.hero{background:url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200') center/cover;height:520px;display:flex;align-items:center;justify-content:center;text-align:center;color:white}
+.hero div{background:rgba(0,0,0,0.55);padding:35px;border-radius:20px}
+.hero h2{font-size:48px;color:#ffb703}
+.hero p{font-size:18px;margin:12px 0}
+.btn{background:#ffb703;color:black;padding:12px 25px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block;margin-top:10px}
+.section{padding:50px 25px;max-width:1100px;margin:auto;text-align:center}
+.section h2{font-size:32px;margin-bottom:8px}
+.section p{color:#666;margin-bottom:25px}
+.rooms{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+.card{background:white;border-radius:18px;overflow:hidden;width:320px;box-shadow:0 10px 25px rgba(0,0,0,0.12)}
+.card img{width:100%;height:200px;object-fit:cover}
+.card div{padding:18px;text-align:left}
+.card h3{font-size:22px}
+.price{color:#e76f51;font-weight:bold;font-size:20px;margin:8px 0}
+.card ul{list-style:none;color:#555;line-height:1.8}
+.book{background:#1a120b;color:white;padding:45px 25px;text-align:center;border-radius:20px;max-width:900px;margin:20px auto}
+.book input,.book select{padding:12px;width:45%;margin:8px;border-radius:10px;border:none;outline:none}
+.book button{background:#ffb703;padding:13px 30px;border:none;border-radius:30px;font-weight:bold;cursor:pointer;font-size:16px}
+.menu{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+.menu div{background:white;padding:20px;border-radius:15px;width:250px;box-shadow:0 5px 15px rgba(0,0,0,0.1)}
+footer{background:#111;color:#aaa;text-align:center;padding:20px;margin-top:30px}
+@media(max-width:700px){.hero h2{font-size:32px}.book input,.book select{width:90%}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🏨 HOTEL SHREE <span>| Royal Palace</span></h1>
+<nav><a href="#rooms">Rooms</a><a href="#menu">Menu</a><a href="#book">Booking</a><a href="#contact">Contact</a></nav>
+</header>
+
+<div class="hero">
+<div>
+<h2>Welcome To Royal Palace</h2>
+<p>Mangrul Pir madhil sarvat sundar, swachh ani budget-friendly Hotel</p>
+<p>⭐ 4.9 Rating | AC Rooms | Pure Veg & Non-Veg | Free WiFi</p>
+<a class="btn" href="#book">Book Room Now</a>
+</div>
+</div>
+
+<div class="section" id="rooms">
+<h2>🛏️ Aamche Rooms</h2>
+<p>Pratyek room madhe AC, TV, WiFi, Hot Water ani 24hr Service</p>
+<div class="rooms">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800">
+<div><h3>Deluxe Room</h3><div class="price">₹999 / Night</div><ul><li>✅ Double Bed</li><li>✅ AC + TV</li><li>✅ Free Breakfast</li></ul><a class="btn" href="#book">Book Now</a></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800">
+<div><h3>Super Deluxe Room</h3><div class="price">₹1499 / Night</div><ul><li>✅ King Size Bed</li><li>✅ AC + Smart TV</li><li>✅ Dinner Free</li></ul><a class="btn" href="#book">Book Now</a></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800">
+<div><h3>Family Suite</h3><div class="price">₹2499 / Night</div><ul><li>✅ 4 Person Capacity</li><li>✅ 2 Rooms + Hall</li><li>✅ Full Meals Free</li></ul><a class="btn" href="#book">Book Now</a></div>
+</div>
+</div>
+</div>
+
+<div class="section" id="menu">
+<h2>🍽️ Famous Menu</h2>
+<p>Amchya Hotel chi Special Thali ekda nakki try kara!</p>
+<div class="menu">
+<div><h3>🥘 Veg Thali</h3><p>Paneer, Dal Fry, Roti, Rice, Salad, Sweet</p><b>₹180 Only</b></div>
+<div><h3>🍗 Chicken Thali</h3><p>Chicken Curry, Roti, Rice, Salad, Raita</p><b>₹280 Only</b></div>
+<div><h3>🍕 Pizza & Fast Food</h3><p>Veg Pizza, Burger, Sandwich, Cold Drink</p><b>₹99 Pasun</b></div>
+<div><h3>☕ Chai & Breakfast</h3><p>Poha, Idli, Misal, Chai, Coffee</p><b>₹40 Pasun</b></div>
+</div>
+</div>
+
+<div class="book" id="book">
+<h2>📅 Room Booking Form</h2><br>
+<input type="text" placeholder="Tumcha Naav">
+<input type="tel" placeholder="Mobile Number"><br>
+<input type="date">
+<select><option>Deluxe - ₹999</option><option>Super Deluxe - ₹1499</option><option>Family Suite - ₹2499</option></select><br>
+<button onclick="alert('Dhanyavad! Tumchi Booking Confirm Jhali ahe. Amhi tumhala call karu.')">Confirm Booking ✅</button>
+<p style="margin-top:15px;color:#ffb703">Booking sathi Call kara: 98765 43210</p>
+</div>
+
+<div class="section" id="contact">
+<h2>📍 Amcha Address</h2>
+<p>Main Road, Mangrul Pir, Dist. Washim, Maharashtra 444403<br>Timing: Sakali 7 te Ratri 11 | Parcel Available</p>
+</div>
+
+<footer>© 2026 Hotel Shree Royal Palace | Made with ❤️ in Mangrul Pir</footer>
+
+</body>
+</html>
